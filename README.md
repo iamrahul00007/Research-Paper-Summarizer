@@ -36,8 +36,8 @@ A Streamlit app that summarizes well-known machine learning papers using Google 
 ### Installation
 
 ```bash
-git clone <your-repository-url>
-cd <repository-folder>
+git clone <https://github.com/iamrahul00007/Research-Paper-Summarizer>
+cd <Research-Paper-Summarizer>
 
 python -m venv venv
 venv\Scripts\activate          # Windows
