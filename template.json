@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "length",
+        "paper",
+        "style"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\n    Please summarize the research paper titled \"{paper}\" in a {style} style with a {length} length.\n    1. Mathematical details:\n        - Include relevant equations, formulas, and mathematical concepts from the paper.\n        - Provide clear explanations of the mathematical principles and their significance in the context of the research.\n    2. Analogies and Examples:\n        - Use analogies and real-world examples to illustrate complex mathematical concepts.\n    Use certain information is not available in the paper, please indicate that it is not available, instead of making assumptions or fabricating information.\n\n    Ensure that the summary is accurate, concise, and captures the essence of the research paper. Avoid unnecessary repetition and focus on the key findings and contributions of the paper.\n    ",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}
